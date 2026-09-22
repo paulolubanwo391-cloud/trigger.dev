@@ -1,4 +1,7 @@
 {
-  "recommendations": ["bierner.comment-tagged-templates"],
-  "unwantedRecommendations": []
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
