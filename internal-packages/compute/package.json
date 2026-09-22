@@ -22,7 +22,7 @@
   "scripts": {
     "clean": "rimraf dist",
     "typecheck": "tsc --noEmit",
-    "build": "pnpm run clean && tsc -p tsconfig.build.json",
-    "dev": "tsc --watch -p tsconfig.build.json"
+    "build": "node init && pnpm run clean && tsc -p tsconfig.build.json",
+    "dev": "node init && tsc --watch -p tsconfig.build.json"
   }
 }
